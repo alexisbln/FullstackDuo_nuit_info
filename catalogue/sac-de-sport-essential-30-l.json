@@ -1,0 +1,740 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "406613",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "210",
+          "label": "noir",
+          "hexa": "#1a1a1a"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "211",
+          "label": "bleu",
+          "hexa": "#0082c3"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2635",
+  "brandLabel": "DOMYOS",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/domyos",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Une poche pour les chaussures, une pour la serviette.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "b7cddf2e-582f-5a86-ac10-6f5d7f83e07d",
+    "b689d521-c759-5ad4-bacd-1be9594ce88b",
+    "bc0a9950-7a93-5213-afa2-20408ad20c47",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Fitness"
+    ],
+    [
+      "Tous les sports",
+      "Fitness",
+      "Sacs"
+    ],
+    [
+      "Tous les sports",
+      "Fitness",
+      "Sacs",
+      "Sacs de sport"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Fitness",
+    "Sacs",
+    "Sacs de sport",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "37",
+    "label": "sacs de sport"
+  },
+  "communicationWeight": "0,5 kg",
+  "description": "<p>Tous ceux qui vont à la salle ou à la piscine.</p>",
+  "designedFor": "Tous ceux qui vont à la salle ou à la piscine.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Poche chaussures",
+      "functionalityValue": "Elle isole les chaussures du reste."
+    },
+    {
+      "functionalityTitle": "Bandoulière réglable",
+      "functionalityValue": "Portage confortable."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "5",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "3898f3d3-f6d4-5e40-8d3e-5f4f19217ba7",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests de charge et de coutures.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "4066130",
+      "colors": [
+        {
+          "colorId": "210",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "210",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "composition": "Tissu : 100 % polyester",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/sac-de-sport-essential-30-l.png",
+              "media": {
+                "extension": "png",
+                "name": "sac-de-sport-essential-30-l",
+                "resource": "assets/img/sac-de-sport-essential-30-l"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Sac de sport Essential 30 L noir",
+      "url": "p/sac-de-sport-essential-30-l-noir/406613/c1m4066130",
+      "sparePartsUrl": "p-a/sac-de-sport-essential-30-l/_/N-0?mc=4066130",
+      "skus": [
+        {
+          "skuId": "7f704adc-f229-572a-958c-adfbb072d52b",
+          "skuCode": "2066170",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "b7cddf2e-582f-5a86-ac10-6f5d7f83e07d",
+            "b689d521-c759-5ad4-bacd-1be9594ce88b",
+            "bc0a9950-7a93-5213-afa2-20408ad20c47",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Fitness"
+            ],
+            [
+              "Tous les sports",
+              "Fitness",
+              "Sacs"
+            ],
+            [
+              "Tous les sports",
+              "Fitness",
+              "Sacs",
+              "Sacs de sport"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Fitness",
+            "Sacs",
+            "Sacs de sport",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000040661300"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 17.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 17.99,
+          "priceWithoutTaxes": 14.99,
+          "primaryGtins": [
+            "3000040661300"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "30 L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "30 L",
+          "sizeValueLabel": "30 L",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "30 L",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac de sport Essential 30 L noir",
+          "weight": "0,5 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m4066130"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "4066131",
+      "colors": [
+        {
+          "colorId": "211",
+          "colorLabel": "bleu",
+          "colorHexa": "#0082c3"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "211",
+          "colorLabel": "bleu",
+          "colorHexa": "#0082c3"
+        }
+      ],
+      "composition": "Tissu : 100 % polyester",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/sac-de-sport-essential-30-l.png",
+              "media": {
+                "extension": "png",
+                "name": "sac-de-sport-essential-30-l",
+                "resource": "assets/img/sac-de-sport-essential-30-l"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Sac de sport Essential 30 L bleu",
+      "url": "p/sac-de-sport-essential-30-l-bleu/406613/c1m4066131",
+      "sparePartsUrl": "p-a/sac-de-sport-essential-30-l/_/N-0?mc=4066131",
+      "skus": [
+        {
+          "skuId": "b179ffc6-ad4e-5359-a5ff-d3f132a5d6da",
+          "skuCode": "2066170",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "b7cddf2e-582f-5a86-ac10-6f5d7f83e07d",
+            "b689d521-c759-5ad4-bacd-1be9594ce88b",
+            "bc0a9950-7a93-5213-afa2-20408ad20c47",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Fitness"
+            ],
+            [
+              "Tous les sports",
+              "Fitness",
+              "Sacs"
+            ],
+            [
+              "Tous les sports",
+              "Fitness",
+              "Sacs",
+              "Sacs de sport"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Fitness",
+            "Sacs",
+            "Sacs de sport",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000040661310"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 17.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 17.99,
+          "priceWithoutTaxes": 14.99,
+          "primaryGtins": [
+            "3000040661310"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "30 L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "30 L",
+          "sizeValueLabel": "30 L",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "30 L",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac de sport Essential 30 L bleu",
+          "weight": "0,5 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m4066131"
+    }
+  ],
+  "natureLabel": "sacs de sport",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "volume",
+      "productBenefitValue": "30 litres",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "poches",
+      "productBenefitValue": "Poche chaussures séparée",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "portage",
+      "productBenefitValue": "Bandoulière réglable",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "matière",
+      "productBenefitValue": "Tissu résistant",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "SACS",
+  "productNatureId": "20999",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "127",
+    "label": "sacs de sport"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "314cbd1f-0b15-557c-8a5a-0b5516e5fcf6",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "56b0df64-32f6-55fc-9957-17234f6caac9",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "3fec7a3f-c5b5-5632-80d8-90bb40ad934c",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.5,
+    "count": 5230
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "fitness"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "fitness"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "5e1b35a0-4418-5dce-8ec5-538bcd1ca008",
+      "name": "Fitness"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "1bfcc62a-d367-570a-9d76-b06dfdfd004b",
+      "name": "Fitness"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "tous niveaux"
+    }
+  ],
+  "supermodelPath": "sac-de-sport-essential-30-l/_/R-p-406613",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/sac-de-sport-essential-30-l/406613/c1m4066131",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Sac de sport Essential 30 L",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": null
+}

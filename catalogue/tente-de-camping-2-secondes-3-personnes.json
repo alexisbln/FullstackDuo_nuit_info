@@ -1,0 +1,792 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "799422",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "30",
+          "label": "gris foncé",
+          "hexa": "#4b535b"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "31",
+          "label": "vert",
+          "hexa": "#4d6b4a"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2716",
+  "brandLabel": "QUECHUA",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/quechua",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Faire sécher complètement avant le rangement.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Faire sécher complètement avant le rangement."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas laver en machine."
+    }
+  ],
+  "catchline": "Montée en 2 secondes, fraîcheur garantie dans la chambre noire.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "29dc9cd5-7181-57a1-a0ef-f855aaf8a91d",
+    "c2166fc0-cdb8-51a9-a0ba-2f820b68e6aa",
+    "20c9cb1d-4892-5434-b4a8-7abb9b5935e8",
+    "a929da4a-126d-5c09-8473-75f549bf3188",
+    "8e8bcb75-71de-5058-8d38-92f79eb70344",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Camping"
+    ],
+    [
+      "Tous les sports",
+      "Camping",
+      "Tentes"
+    ],
+    [
+      "Tous les sports",
+      "Camping",
+      "Tentes",
+      "Tentes 2 secondes"
+    ],
+    [
+      "Bons plans & prix justes"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Camping",
+    "Tentes",
+    "Tentes 2 secondes",
+    "Bons plans & prix justes",
+    "Bons plans",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "49",
+    "label": "tentes"
+  },
+  "communicationWeight": "4,9 kg",
+  "description": "<p>Les campeurs qui veulent planter la tente en un geste et dormir plus longtemps.</p>",
+  "designedFor": "Les campeurs qui veulent planter la tente en un geste et dormir plus longtemps.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Montage 2 secondes",
+      "functionalityValue": "On la sort du sac, on la déplie, c'est monté."
+    },
+    {
+      "functionalityTitle": "Chambre noire",
+      "functionalityValue": "Le tissu bloque 99 % de la lumière pour mieux dormir."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "c1c6d7ca-065a-5eed-a05f-ff131ef4ace0",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests d'étanchéité, de résistance au vent et aux UV en laboratoire.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Faire sécher complètement avant le rangement.\nNe pas laver en machine.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "7994220",
+      "colors": [
+        {
+          "colorId": "30",
+          "colorLabel": "gris foncé",
+          "colorHexa": "#4b535b"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "30",
+          "colorLabel": "gris foncé",
+          "colorHexa": "#4b535b"
+        }
+      ],
+      "composition": "Toile : 100 % polyester, 2000 mm",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/tente-de-camping-2-secondes-3-personnes.png",
+              "media": {
+                "extension": "png",
+                "name": "tente-de-camping-2-secondes-3-personnes",
+                "resource": "assets/img/tente-de-camping-2-secondes-3-personnes"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Tente de camping 2 secondes 3 personnes gris foncé",
+      "url": "p/tente-de-camping-2-secondes-3-personnes-gris-fonce/799422/c1m7994220",
+      "sparePartsUrl": "p-a/tente-de-camping-2-secondes-3-personnes/_/N-0?mc=7994220",
+      "skus": [
+        {
+          "skuId": "ce3892a1-5973-5c1d-871e-b55d3d14a831",
+          "skuCode": "2994290",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "29dc9cd5-7181-57a1-a0ef-f855aaf8a91d",
+            "c2166fc0-cdb8-51a9-a0ba-2f820b68e6aa",
+            "20c9cb1d-4892-5434-b4a8-7abb9b5935e8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Camping"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Tentes"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Tentes",
+              "Tentes 2 secondes"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Camping",
+            "Tentes",
+            "Tentes 2 secondes",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000079942200"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 169.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 169.99,
+          "priceWithoutTaxes": 141.66,
+          "primaryGtins": [
+            "3000079942200"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "3 places",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "3 places",
+          "sizeValueLabel": "3 places",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "3 places",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Tente de camping 2 secondes 3 personnes gris foncé",
+          "weight": "4,9 kg",
+          "outOfStock": false,
+          "previousPrice": 189.99,
+          "previousPriceWithoutTaxes": 158.33,
+          "discountRate": 11
+        }
+      ],
+      "varianceCode": "c1m7994220"
+    },
+    {
+      "availableOnline": false,
+      "modelId": "7994221",
+      "colors": [
+        {
+          "colorId": "31",
+          "colorLabel": "vert",
+          "colorHexa": "#4d6b4a"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "31",
+          "colorLabel": "vert",
+          "colorHexa": "#4d6b4a"
+        }
+      ],
+      "composition": "Toile : 100 % polyester, 2000 mm",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/tente-de-camping-2-secondes-3-personnes.png",
+              "media": {
+                "extension": "png",
+                "name": "tente-de-camping-2-secondes-3-personnes",
+                "resource": "assets/img/tente-de-camping-2-secondes-3-personnes"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": false,
+      "sellableOnline": true,
+      "webLabel": "Tente de camping 2 secondes 3 personnes vert",
+      "url": "p/tente-de-camping-2-secondes-3-personnes-vert/799422/c1m7994221",
+      "sparePartsUrl": "p-a/tente-de-camping-2-secondes-3-personnes/_/N-0?mc=7994221",
+      "skus": [
+        {
+          "skuId": "76aa6da9-6702-5193-8371-cb48031913e6",
+          "skuCode": "2994290",
+          "availability": false,
+          "availableInStores": [],
+          "availableOnline": false,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "29dc9cd5-7181-57a1-a0ef-f855aaf8a91d",
+            "c2166fc0-cdb8-51a9-a0ba-2f820b68e6aa",
+            "20c9cb1d-4892-5434-b4a8-7abb9b5935e8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Camping"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Tentes"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Tentes",
+              "Tentes 2 secondes"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Camping",
+            "Tentes",
+            "Tentes 2 secondes",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000079942210"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 169.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 169.99,
+          "priceWithoutTaxes": 141.66,
+          "primaryGtins": [
+            "3000079942210"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "3 places",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "3 places",
+          "sizeValueLabel": "3 places",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "3 places",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Tente de camping 2 secondes 3 personnes vert",
+          "weight": "4,9 kg",
+          "outOfStock": true,
+          "previousPrice": 189.99,
+          "previousPriceWithoutTaxes": 158.33,
+          "discountRate": 11
+        }
+      ],
+      "varianceCode": "c1m7994221"
+    }
+  ],
+  "natureLabel": "tentes",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "montage",
+      "productBenefitValue": "Montage en 2 secondes",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "étanchéité",
+      "productBenefitValue": "Colonne d'eau 2000 mm",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "couchage",
+      "productBenefitValue": "3 places",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Chambre noire et ventilation",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "CAMPING",
+  "productNatureId": "21443",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "139",
+    "label": "tentes de camping"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "c447e277-d8a2-59a0-9843-201245a342f5",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "e2b900cf-0cd3-5054-9ee9-aa8962d82ae6",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "3c60e54b-11ab-5dce-9993-41b44dcd8c51",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.5,
+    "count": 3870
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "camping"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "camping"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "1f6acca5-f37f-558e-9b17-6c6283c452c6",
+      "name": "Camping"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "e2f5d4a9-0d16-52c7-8cb8-eba216e1a8d2",
+      "name": "Camping"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "7",
+      "structurationTypeLabel": "nombre de places",
+      "structurationValueId": "2",
+      "structurationValueLabel": "3"
+    },
+    {
+      "structurationValueStructurationTypeId": "8",
+      "structurationTypeLabel": "saison",
+      "structurationValueId": "3",
+      "structurationValueLabel": "été"
+    }
+  ],
+  "supermodelPath": "tente-de-camping-2-secondes-3-personnes/_/R-p-799422",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/tente-de-camping-2-secondes-3-personnes/799422/c1m7994221",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Tente de camping 2 secondes 3 personnes",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": "Ne pas utiliser de réchaud à l'intérieur."
+}

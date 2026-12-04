@@ -1,0 +1,1496 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "571731",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "220",
+          "label": "noir",
+          "hexa": "#1a1a1a"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "221",
+          "label": "blanc",
+          "hexa": "#f4f4f4"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2511",
+  "brandLabel": "WEDZE",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/wedze",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Léger, chaud et compatible avec ton masque.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "98190037-4885-5c31-89b5-51f79104bf05",
+    "dce6dd8c-c36c-5772-a779-4bcabb7cd990",
+    "3f7e328f-e86a-5067-92e4-865c4de10992",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Ski"
+    ],
+    [
+      "Tous les sports",
+      "Ski",
+      "Casques"
+    ],
+    [
+      "Tous les sports",
+      "Ski",
+      "Casques",
+      "Casques de ski"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Ski",
+    "Casques",
+    "Casques de ski",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "32",
+    "label": "casques de ski"
+  },
+  "communicationWeight": "0,45 kg",
+  "description": "<p>Les skieurs et snowboardeurs de tous niveaux.</p>",
+  "designedFor": "Les skieurs et snowboardeurs de tous niveaux.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Réglage molette",
+      "functionalityValue": "Serrage précis en un geste."
+    },
+    {
+      "functionalityTitle": "Aération",
+      "functionalityValue": "Réglage des aérations selon la température."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "5",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "f1a81872-d3a0-5855-8b45-80ac736ad103",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests de choc à froid.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "5717310",
+      "colors": [
+        {
+          "colorId": "220",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "220",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "composition": "Coque : ABS",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/casque-de-ski-feel-500.png",
+              "media": {
+                "extension": "png",
+                "name": "casque-de-ski-feel-500",
+                "resource": "assets/img/casque-de-ski-feel-500"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Casque de ski Feel 500 noir",
+      "url": "p/casque-de-ski-feel-500-noir/571731/c1m5717310",
+      "sparePartsUrl": "p-a/casque-de-ski-feel-500/_/N-0?mc=5717310",
+      "skus": [
+        {
+          "skuId": "a283cba7-2fb2-5db4-a99f-9438463adb27",
+          "skuCode": "2717360",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "dce6dd8c-c36c-5772-a779-4bcabb7cd990",
+            "3f7e328f-e86a-5067-92e4-865c4de10992",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques",
+              "Casques de ski"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Casques",
+            "Casques de ski",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000057173100"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 39.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 39.99,
+          "priceWithoutTaxes": 33.33,
+          "primaryGtins": [
+            "3000057173100"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "S",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "S",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Casque de ski Feel 500 noir",
+          "weight": "0,45 kg",
+          "outOfStock": false
+        },
+        {
+          "skuId": "ba41e18f-a88f-540d-8946-adf93e4b5457",
+          "skuCode": "2717361",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "dce6dd8c-c36c-5772-a779-4bcabb7cd990",
+            "3f7e328f-e86a-5067-92e4-865c4de10992",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques",
+              "Casques de ski"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Casques",
+            "Casques de ski",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000057173101"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 39.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 39.99,
+          "priceWithoutTaxes": 33.33,
+          "primaryGtins": [
+            "3000057173101"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "M",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "M",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Casque de ski Feel 500 noir",
+          "weight": "0,45 kg",
+          "outOfStock": false
+        },
+        {
+          "skuId": "2ad5e92f-1287-59a0-b5d6-079e31164960",
+          "skuCode": "2717362",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "dce6dd8c-c36c-5772-a779-4bcabb7cd990",
+            "3f7e328f-e86a-5067-92e4-865c4de10992",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques",
+              "Casques de ski"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Casques",
+            "Casques de ski",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000057173102"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 39.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 39.99,
+          "priceWithoutTaxes": 33.33,
+          "primaryGtins": [
+            "3000057173102"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": 2,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17002,
+                  "label": "L",
+                  "order": 2002
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Casque de ski Feel 500 noir",
+          "weight": "0,45 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m5717310"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "5717311",
+      "colors": [
+        {
+          "colorId": "221",
+          "colorLabel": "blanc",
+          "colorHexa": "#f4f4f4"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "221",
+          "colorLabel": "blanc",
+          "colorHexa": "#f4f4f4"
+        }
+      ],
+      "composition": "Coque : ABS",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/casque-de-ski-feel-500.png",
+              "media": {
+                "extension": "png",
+                "name": "casque-de-ski-feel-500",
+                "resource": "assets/img/casque-de-ski-feel-500"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Casque de ski Feel 500 blanc",
+      "url": "p/casque-de-ski-feel-500-blanc/571731/c1m5717311",
+      "sparePartsUrl": "p-a/casque-de-ski-feel-500/_/N-0?mc=5717311",
+      "skus": [
+        {
+          "skuId": "e85b81fc-c0be-5c50-9cf1-1a73534965ba",
+          "skuCode": "2717360",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "dce6dd8c-c36c-5772-a779-4bcabb7cd990",
+            "3f7e328f-e86a-5067-92e4-865c4de10992",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques",
+              "Casques de ski"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Casques",
+            "Casques de ski",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000057173110"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 39.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 39.99,
+          "priceWithoutTaxes": 33.33,
+          "primaryGtins": [
+            "3000057173110"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "S",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "S",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Casque de ski Feel 500 blanc",
+          "weight": "0,45 kg",
+          "outOfStock": false
+        },
+        {
+          "skuId": "4205e195-50fc-5908-acac-5b0288e47042",
+          "skuCode": "2717361",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "dce6dd8c-c36c-5772-a779-4bcabb7cd990",
+            "3f7e328f-e86a-5067-92e4-865c4de10992",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques",
+              "Casques de ski"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Casques",
+            "Casques de ski",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000057173111"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 39.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 39.99,
+          "priceWithoutTaxes": 33.33,
+          "primaryGtins": [
+            "3000057173111"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "M",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "M",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Casque de ski Feel 500 blanc",
+          "weight": "0,45 kg",
+          "outOfStock": false
+        },
+        {
+          "skuId": "564c4f17-ecdf-5334-9eff-6fd2b2648084",
+          "skuCode": "2717362",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "dce6dd8c-c36c-5772-a779-4bcabb7cd990",
+            "3f7e328f-e86a-5067-92e4-865c4de10992",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Casques",
+              "Casques de ski"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Casques",
+            "Casques de ski",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000057173112"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 39.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 39.99,
+          "priceWithoutTaxes": 33.33,
+          "primaryGtins": [
+            "3000057173112"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": 2,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17002,
+                  "label": "L",
+                  "order": 2002
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Casque de ski Feel 500 blanc",
+          "weight": "0,45 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m5717311"
+    }
+  ],
+  "natureLabel": "casques de ski",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "sécurité",
+      "productBenefitValue": "Norme CE ski",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "poids",
+      "productBenefitValue": "450 g",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "compatibilité",
+      "productBenefitValue": "Clip pour masque",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "réglage",
+      "productBenefitValue": "Molette de serrage",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "SKI",
+  "productNatureId": "20814",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "122",
+    "label": "casques"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "304e274d-d4de-5aef-ab11-27a8576cafc5",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "2c8d98a2-d8f7-5e6c-91f5-4d8d25dec9e0",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "b74f6251-f88a-5958-a316-e6e1e64f1136",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.5,
+    "count": 1480
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "ski"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "ski"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "93003237-2f4c-5f75-8bd7-8c7d3e2befc3",
+      "name": "Ski"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "a2cdaea6-2b37-5e94-93a5-71e41e98264c",
+      "name": "Ski"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "tous niveaux"
+    }
+  ],
+  "supermodelPath": "casque-de-ski-feel-500/_/R-p-571731",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/casque-de-ski-feel-500/571731/c1m5717311",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Casque de ski Feel 500",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": null
+}

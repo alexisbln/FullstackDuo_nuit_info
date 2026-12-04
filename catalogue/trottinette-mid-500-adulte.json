@@ -1,0 +1,785 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "775885",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "140",
+          "label": "noir",
+          "hexa": "#1a1a1a"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "141",
+          "label": "bleu",
+          "hexa": "#0082c3"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2519",
+  "brandLabel": "OXELO",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/oxelo",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Se plie en une seconde pour monter dans le bus.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "d8ac7740-46cb-5842-be73-f8beb707d2c6",
+    "2a095377-5945-5ddd-977a-53272669af53",
+    "c55a549c-29d4-5c71-b59f-1019dec2a8fe",
+    "a929da4a-126d-5c09-8473-75f549bf3188",
+    "8e8bcb75-71de-5058-8d38-92f79eb70344",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Trottinette"
+    ],
+    [
+      "Tous les sports",
+      "Trottinette",
+      "Trottinettes"
+    ],
+    [
+      "Tous les sports",
+      "Trottinette",
+      "Trottinettes",
+      "Trottinettes adulte"
+    ],
+    [
+      "Bons plans & prix justes"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Trottinette",
+    "Trottinettes",
+    "Trottinettes adulte",
+    "Bons plans & prix justes",
+    "Bons plans",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "36",
+    "label": "trottinettes"
+  },
+  "communicationWeight": "4,6 kg",
+  "description": "<p>Les urbains qui font des trajets de 1 à 5 km.</p>",
+  "designedFor": "Les urbains qui font des trajets de 1 à 5 km.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Pliage rapide",
+      "functionalityValue": "Un levier, c'est plié."
+    },
+    {
+      "functionalityTitle": "Frein arrière",
+      "functionalityValue": "Freinage progressif et sûr."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "5",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "2019347c-2970-5b04-a78a-96c954d04ec1",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests de résistance du guidon et du pliage.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "7758850",
+      "colors": [
+        {
+          "colorId": "140",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "140",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "composition": "Plateau : aluminium",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/trottinette-mid-500-adulte.png",
+              "media": {
+                "extension": "png",
+                "name": "trottinette-mid-500-adulte",
+                "resource": "assets/img/trottinette-mid-500-adulte"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Trottinette Mid 500 adulte noir",
+      "url": "p/trottinette-mid-500-adulte-noir/775885/c1m7758850",
+      "sparePartsUrl": "p-a/trottinette-mid-500-adulte/_/N-0?mc=7758850",
+      "skus": [
+        {
+          "skuId": "6bc81348-bb7a-58b4-9f24-97097329996e",
+          "skuCode": "2758920",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "d8ac7740-46cb-5842-be73-f8beb707d2c6",
+            "2a095377-5945-5ddd-977a-53272669af53",
+            "c55a549c-29d4-5c71-b59f-1019dec2a8fe",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Trottinette"
+            ],
+            [
+              "Tous les sports",
+              "Trottinette",
+              "Trottinettes"
+            ],
+            [
+              "Tous les sports",
+              "Trottinette",
+              "Trottinettes",
+              "Trottinettes adulte"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Trottinette",
+            "Trottinettes",
+            "Trottinettes adulte",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000077588500"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 129.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 129.99,
+          "priceWithoutTaxes": 108.33,
+          "primaryGtins": [
+            "3000077588500"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "Unique",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "Unique",
+          "sizeValueLabel": "Unique",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "Unique",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Trottinette Mid 500 adulte noir",
+          "weight": "4,6 kg",
+          "outOfStock": false,
+          "previousPrice": 149.99,
+          "previousPriceWithoutTaxes": 124.99,
+          "discountRate": 13
+        }
+      ],
+      "varianceCode": "c1m7758850"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "7758851",
+      "colors": [
+        {
+          "colorId": "141",
+          "colorLabel": "bleu",
+          "colorHexa": "#0082c3"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "141",
+          "colorLabel": "bleu",
+          "colorHexa": "#0082c3"
+        }
+      ],
+      "composition": "Plateau : aluminium",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/trottinette-mid-500-adulte.png",
+              "media": {
+                "extension": "png",
+                "name": "trottinette-mid-500-adulte",
+                "resource": "assets/img/trottinette-mid-500-adulte"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Trottinette Mid 500 adulte bleu",
+      "url": "p/trottinette-mid-500-adulte-bleu/775885/c1m7758851",
+      "sparePartsUrl": "p-a/trottinette-mid-500-adulte/_/N-0?mc=7758851",
+      "skus": [
+        {
+          "skuId": "6a575c61-06d7-531c-aaeb-2103f59399a7",
+          "skuCode": "2758920",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "d8ac7740-46cb-5842-be73-f8beb707d2c6",
+            "2a095377-5945-5ddd-977a-53272669af53",
+            "c55a549c-29d4-5c71-b59f-1019dec2a8fe",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Trottinette"
+            ],
+            [
+              "Tous les sports",
+              "Trottinette",
+              "Trottinettes"
+            ],
+            [
+              "Tous les sports",
+              "Trottinette",
+              "Trottinettes",
+              "Trottinettes adulte"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Trottinette",
+            "Trottinettes",
+            "Trottinettes adulte",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000077588510"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 129.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 129.99,
+          "priceWithoutTaxes": 108.33,
+          "primaryGtins": [
+            "3000077588510"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "Unique",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "Unique",
+          "sizeValueLabel": "Unique",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "Unique",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Trottinette Mid 500 adulte bleu",
+          "weight": "4,6 kg",
+          "outOfStock": false,
+          "previousPrice": 149.99,
+          "previousPriceWithoutTaxes": 124.99,
+          "discountRate": 13
+        }
+      ],
+      "varianceCode": "c1m7758851"
+    }
+  ],
+  "natureLabel": "trottinettes",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "pliage",
+      "productBenefitValue": "Mécanisme à levier",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "roues",
+      "productBenefitValue": "Grandes roues 200 mm",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "poids",
+      "productBenefitValue": "4,6 kg",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "charge",
+      "productBenefitValue": "Jusqu'à 100 kg",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "GLISSE URBAINE",
+  "productNatureId": "20962",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "126",
+    "label": "trottinettes"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "019d609e-7264-549c-a753-a05ba39fe6c5",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "50b3787c-fa05-5de3-b0ee-fbee8af726b0",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "0e401466-9530-5ecc-8a01-f5801ae1d6ec",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.6,
+    "count": 1980
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "trottinette"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "trottinette"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "8744f77c-be0f-5778-a076-de6706af140c",
+      "name": "Trottinette"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "9210f1ca-e347-52e1-a837-58eb768b1404",
+      "name": "Trottinette"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationValueStructurationTypeId": "7",
+      "structurationTypeLabel": "charge maximale",
+      "structurationValueId": "2",
+      "structurationValueLabel": "100 kg"
+    }
+  ],
+  "supermodelPath": "trottinette-mid-500-adulte/_/R-p-775885",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/trottinette-mid-500-adulte/775885/c1m7758851",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Trottinette Mid 500 adulte",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": "Poids maximal de l'utilisateur : 100 kg."
+}

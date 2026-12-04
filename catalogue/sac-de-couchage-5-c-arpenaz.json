@@ -1,0 +1,746 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "823147",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "170",
+          "label": "gris",
+          "hexa": "#7b838b"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "171",
+          "label": "bleu",
+          "hexa": "#1565c0"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2716",
+  "brandLabel": "QUECHUA",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/quechua",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Chaud jusqu'à 5 °C et petit dans le sac.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "29dc9cd5-7181-57a1-a0ef-f855aaf8a91d",
+    "d2d9dab0-67ed-57ba-9916-ad6c6e84d44b",
+    "6eca7636-bef0-57ca-87b1-e8375b5959d1",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Camping"
+    ],
+    [
+      "Tous les sports",
+      "Camping",
+      "Couchage"
+    ],
+    [
+      "Tous les sports",
+      "Camping",
+      "Couchage",
+      "Sacs de couchage"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Camping",
+    "Couchage",
+    "Sacs de couchage",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "38",
+    "label": "sacs de couchage"
+  },
+  "communicationWeight": "1,3 kg",
+  "description": "<p>Les campeurs qui dorment sous la tente au printemps et en été.</p>",
+  "designedFor": "Les campeurs qui dorment sous la tente au printemps et en été.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Température de confort 10 °C",
+      "functionalityValue": "Dormir bien au chaud en été."
+    },
+    {
+      "functionalityTitle": "Compressible",
+      "functionalityValue": "Il se range dans un petit sac."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "5",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "f9b5c7b2-198e-5f8c-ae04-33f193401962",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests thermiques en chambre froide.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "8231470",
+      "colors": [
+        {
+          "colorId": "170",
+          "colorLabel": "gris",
+          "colorHexa": "#7b838b"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "170",
+          "colorLabel": "gris",
+          "colorHexa": "#7b838b"
+        }
+      ],
+      "composition": "Extérieur : 100 % polyester",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/sac-de-couchage-5-c-arpenaz.png",
+              "media": {
+                "extension": "png",
+                "name": "sac-de-couchage-5-c-arpenaz",
+                "resource": "assets/img/sac-de-couchage-5-c-arpenaz"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Sac de couchage 5 °C Arpenaz gris",
+      "url": "p/sac-de-couchage-5-c-arpenaz-gris/823147/c1m8231470",
+      "sparePartsUrl": "p-a/sac-de-couchage-5-c-arpenaz/_/N-0?mc=8231470",
+      "skus": [
+        {
+          "skuId": "75a65c3a-fb48-5fae-ab63-aba6d5775648",
+          "skuCode": "2231550",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "29dc9cd5-7181-57a1-a0ef-f855aaf8a91d",
+            "d2d9dab0-67ed-57ba-9916-ad6c6e84d44b",
+            "6eca7636-bef0-57ca-87b1-e8375b5959d1",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Camping"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Couchage"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Couchage",
+              "Sacs de couchage"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Camping",
+            "Couchage",
+            "Sacs de couchage",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082314700"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 34.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 34.99,
+          "priceWithoutTaxes": 29.16,
+          "primaryGtins": [
+            "3000082314700"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "Unique",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "Unique",
+          "sizeValueLabel": "Unique",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "Unique",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac de couchage 5 °C Arpenaz gris",
+          "weight": "1,3 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m8231470"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "8231471",
+      "colors": [
+        {
+          "colorId": "171",
+          "colorLabel": "bleu",
+          "colorHexa": "#1565c0"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "171",
+          "colorLabel": "bleu",
+          "colorHexa": "#1565c0"
+        }
+      ],
+      "composition": "Extérieur : 100 % polyester",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/sac-de-couchage-5-c-arpenaz.png",
+              "media": {
+                "extension": "png",
+                "name": "sac-de-couchage-5-c-arpenaz",
+                "resource": "assets/img/sac-de-couchage-5-c-arpenaz"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Sac de couchage 5 °C Arpenaz bleu",
+      "url": "p/sac-de-couchage-5-c-arpenaz-bleu/823147/c1m8231471",
+      "sparePartsUrl": "p-a/sac-de-couchage-5-c-arpenaz/_/N-0?mc=8231471",
+      "skus": [
+        {
+          "skuId": "52dc3d80-d00c-5e8c-9c7a-619fa527840c",
+          "skuCode": "2231550",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "29dc9cd5-7181-57a1-a0ef-f855aaf8a91d",
+            "d2d9dab0-67ed-57ba-9916-ad6c6e84d44b",
+            "6eca7636-bef0-57ca-87b1-e8375b5959d1",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Camping"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Couchage"
+            ],
+            [
+              "Tous les sports",
+              "Camping",
+              "Couchage",
+              "Sacs de couchage"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Camping",
+            "Couchage",
+            "Sacs de couchage",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082314710"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 34.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 34.99,
+          "priceWithoutTaxes": 29.16,
+          "primaryGtins": [
+            "3000082314710"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "Unique",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "Unique",
+          "sizeValueLabel": "Unique",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "Unique",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac de couchage 5 °C Arpenaz bleu",
+          "weight": "1,3 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m8231471"
+    }
+  ],
+  "natureLabel": "sacs de couchage",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "température",
+      "productBenefitValue": "Confort 10 °C, limite 5 °C",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "poids",
+      "productBenefitValue": "1,3 kg",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "fermeture",
+      "productBenefitValue": "Zip double sens",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "encombrement",
+      "productBenefitValue": "Compact",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "CAMPING",
+  "productNatureId": "21036",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "128",
+    "label": "sacs de couchage"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "960c5034-3ab8-5fd5-bd8c-779261c0c61b",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "7d41a502-1c05-5929-8a8f-9474bbaca246",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "db800581-3a1d-5149-b167-29ee8bd7c7e2",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.5,
+    "count": 3320
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "camping"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "camping"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "1f6acca5-f37f-558e-9b17-6c6283c452c6",
+      "name": "Camping"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "e2f5d4a9-0d16-52c7-8cb8-eba216e1a8d2",
+      "name": "Camping"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationValueStructurationTypeId": "7",
+      "structurationTypeLabel": "température",
+      "structurationValueId": "2",
+      "structurationValueLabel": "5 °C"
+    }
+  ],
+  "supermodelPath": "sac-de-couchage-5-c-arpenaz/_/R-p-823147",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/sac-de-couchage-5-c-arpenaz/823147/c1m8231471",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Sac de couchage 5 °C Arpenaz",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": null
+}

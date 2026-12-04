@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Démo du composant litha-coffee-loader (défi Litha Coffee Loading, Nuit de l'Info 2026) : indicateur de chargement « machine à café » en JavaScript pur." />
+  <title>Démo litha-coffee-loader — Nuit de l'Info 2026</title>
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .demo-grid { display: grid; gap: 1rem; }
+    .demo-row { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; margin: 0.5rem 0; }
+    .demo-row label { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .demo-row select, .demo-row input[type="color"] {
+      font: inherit; padding: 0.25rem; border: 1px solid var(--border); border-radius: 6px;
+      background: var(--surface); color: var(--text);
+    }
+    .demo-code { overflow-x: auto; padding: 1rem; border-radius: 10px; background: var(--surface-alt); border: 1px solid var(--border); font-size: 0.88rem; }
+    #demo-log { min-height: 1.5em; margin: 0; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Défi Litha Coffee Loading • Nuit de l'Info 2026</p>
+        <h1>litha-coffee-loader : démo</h1>
+      </div>
+      <div class="header-actions">
+        <a href="index.php" class="btn btn-primary">Retour au musée</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container legal-page">
+    <section class="legal-card">
+      <h2>Un café pendant que ça charge</h2>
+      <p>Composant JavaScript autonome, sans dépendance : une fenêtre modale où une machine à café remplit un verre, en durée indéterminée ou avec une progression réelle de 0 à 100 %. C'est le même composant que celui du musée à l'ouverture de la page d'accueil.</p>
+      <p>Paquet npm : <a href="https://www.npmjs.com/package/fullstackduo-litha-coffee-loader"
+          rel="noopener noreferrer">fullstackduo-litha-coffee-loader</a> · Dépôt : <a
+          href="https://github.com/alexisbln/FullstackDuo_nuit_info/tree/main/packages/litha-coffee-loader"
+          rel="noopener noreferrer">GitHub</a></p>
+    </section>
+
+    <section class="legal-card demo-grid" aria-labelledby="settings-title">
+      <h2 id="settings-title">Réglages</h2>
+      <div class="demo-row">
+        <label>Boisson
+          <select id="drink">
+            <option value="espresso">Espresso</option>
+            <option value="long">Café long</option>
+            <option value="cappuccino">Cappuccino</option>
+          </select>
+        </label>
+        <label>Langue du loader
+          <select id="locale"><option value="fr">Français</option><option value="en">English</option></select>
+        </label>
+      </div>
+      <div class="demo-row">
+        <label><input type="checkbox" id="steam" checked /> Vapeur</label>
+        <label><input type="checkbox" id="beans" checked /> Grains de café</label>
+        <label><input type="checkbox" id="sound" /> Son (désactivé par défaut)</label>
+        <label><input type="checkbox" id="dismissible" /> Fermable (Échap)</label>
+        <label><input type="checkbox" id="autoHide" checked /> Fermeture automatique</label>
+      </div>
+      <div class="demo-row">
+        <label>Fenêtre <input type="color" id="card" value="#006638" /></label>
+        <label>Machine <input type="color" id="machine" value="#fef6ec" /></label>
+        <label>Barre <input type="color" id="accent" value="#fef6ec" /></label>
+      </div>
+      <div class="demo-row">
+        <button type="button" id="btn-indet" class="btn btn-primary">Durée indéterminée (4 s)</button>
+        <button type="button" id="btn-sim" class="btn btn-secondary">Progression 0 → 100 %</button>
+      </div>
+      <p id="demo-log" role="status"></p>
+    </section>
+
+    <section class="legal-card">
+      <h2>Utilisation</h2>
+<pre class="demo-code"><code>import { CoffeeLoader } from "litha-coffee-loader";
+
+const loader = new CoffeeLoader({ drink: "cappuccino", locale: "fr" });
+loader.start();               // durée indéterminée
+loader.setProgress(40);       // progression réelle (0–100)
+loader.setProgress(100);      // café prêt, fermeture automatique
+loader.stop();                // ou fermeture immédiate</code></pre>
+      <p>Accessibilité : focus géré, page inerte pendant l'affichage, barre de progression annoncée, <code>prefers-reduced-motion</code> respecté. Cette page ne dépose aucun cookie, ne charge aucune ressource tierce et n'est pas comptée dans les statistiques d'audience.</p>
+    </section>
+  </main>
+
+  <script src="assets/js/coffee-loader.umd.js"></script>
+  <script src="assets/js/litha-demo.js"></script>
+</body>
+</html>

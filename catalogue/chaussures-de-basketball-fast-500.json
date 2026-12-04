@@ -1,0 +1,3223 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "635397",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "190",
+          "label": "blanc et rouge",
+          "hexa": "#d8d8d8"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "191",
+          "label": "noir",
+          "hexa": "#1a1a1a"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2608",
+  "brandLabel": "TARMAK",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/tarmak",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Accroche et amorti pour les sauts et les changements d'appui.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+    "5902880b-f0e0-554a-8dad-23db028b84aa",
+    "1a7e6112-125c-5984-97c4-d447551decc8",
+    "a929da4a-126d-5c09-8473-75f549bf3188",
+    "8e8bcb75-71de-5058-8d38-92f79eb70344",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Basketball"
+    ],
+    [
+      "Tous les sports",
+      "Basketball",
+      "Chaussures"
+    ],
+    [
+      "Tous les sports",
+      "Basketball",
+      "Chaussures",
+      "Chaussures de basket"
+    ],
+    [
+      "Bons plans & prix justes"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Basketball",
+    "Chaussures",
+    "Chaussures de basket",
+    "Bons plans & prix justes",
+    "Bons plans",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.0142",
+    "production": "0",
+    "total": "7.2",
+    "transport": "0.0379",
+    "use": "2.16"
+  },
+  "commercialProductNature": {
+    "id": "43",
+    "label": "chaussures de basketball"
+  },
+  "communicationWeight": "0,36 kg",
+  "description": "<p>Les basketteurs de club ou de loisir.</p>",
+  "designedFor": "Les basketteurs de club ou de loisir.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Semelle accrocheuse",
+      "functionalityValue": "Adhérence sur parquet."
+    },
+    {
+      "functionalityTitle": "Amorti avant-pied",
+      "functionalityValue": "Reçois les sauts sans fatigue."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "538585e5-7732-52cf-b206-416339786728",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests d'adhérence et d'abrasion.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "6353970",
+      "colors": [
+        {
+          "colorId": "190",
+          "colorLabel": "blanc et rouge",
+          "colorHexa": "#d8d8d8"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "190",
+          "colorLabel": "blanc et rouge",
+          "colorHexa": "#d8d8d8"
+        }
+      ],
+      "composition": "Tige : 100 % polyester",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/chaussures-de-basketball-fast-500.png",
+              "media": {
+                "extension": "png",
+                "name": "chaussures-de-basketball-fast-500",
+                "resource": "assets/img/chaussures-de-basketball-fast-500"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+      "url": "p/chaussures-de-basketball-fast-500-blanc-et-rouge/635397/c1m6353970",
+      "sparePartsUrl": "p-a/chaussures-de-basketball-fast-500/_/N-0?mc=6353970",
+      "skus": [
+        {
+          "skuId": "43b3f030-faaf-581c-8e5c-f20d72739e6d",
+          "skuCode": "2354030",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539700"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539700"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "40",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "40",
+          "sizeValueLabel": "40",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "40",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "58b1484d-3b0e-58e0-9157-5fb4ffc647d9",
+          "skuCode": "2354031",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539701"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539701"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "41",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "41",
+          "sizeValueLabel": "41",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "41",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "4acd8af9-8eaa-59b1-a2ba-b4be5e1b75ac",
+          "skuCode": "2354032",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539702"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539702"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "42",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "42",
+          "sizeValueLabel": "42",
+          "sizeValueSortOrder": 2,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17002,
+                  "label": "42",
+                  "order": 2002
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "0fd4c5fc-afdb-5d51-8c5d-a4e75ed0c49b",
+          "skuCode": "2354033",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539703"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539703"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "43",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "43",
+          "sizeValueLabel": "43",
+          "sizeValueSortOrder": 3,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17003,
+                  "label": "43",
+                  "order": 2003
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "8de8ed56-fe08-52b9-97d7-2d3c358bc8fe",
+          "skuCode": "2354034",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539704"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539704"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "44",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "44",
+          "sizeValueLabel": "44",
+          "sizeValueSortOrder": 4,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17004,
+                  "label": "44",
+                  "order": 2004
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "198ee0fa-e45d-5021-b247-0810bc786c40",
+          "skuCode": "2354035",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539705"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539705"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "45",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "45",
+          "sizeValueLabel": "45",
+          "sizeValueSortOrder": 5,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17005,
+                  "label": "45",
+                  "order": 2005
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "79504158-a0ad-5af0-9ad3-b38a3871e13b",
+          "skuCode": "2354036",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539706"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539706"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "46",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "46",
+          "sizeValueLabel": "46",
+          "sizeValueSortOrder": 6,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17006,
+                  "label": "46",
+                  "order": 2006
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 blanc et rouge",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        }
+      ],
+      "varianceCode": "c1m6353970"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "6353971",
+      "colors": [
+        {
+          "colorId": "191",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "191",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "composition": "Tige : 100 % polyester",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/chaussures-de-basketball-fast-500.png",
+              "media": {
+                "extension": "png",
+                "name": "chaussures-de-basketball-fast-500",
+                "resource": "assets/img/chaussures-de-basketball-fast-500"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Chaussures de basketball Fast 500 noir",
+      "url": "p/chaussures-de-basketball-fast-500-noir/635397/c1m6353971",
+      "sparePartsUrl": "p-a/chaussures-de-basketball-fast-500/_/N-0?mc=6353971",
+      "skus": [
+        {
+          "skuId": "c6dead71-f18a-5dc5-8319-866760f5561a",
+          "skuCode": "2354030",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539710"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539710"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "40",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "40",
+          "sizeValueLabel": "40",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "40",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 noir",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "d7547d9d-7282-50a0-91fc-e9b0eb1d05b2",
+          "skuCode": "2354031",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539711"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539711"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "41",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "41",
+          "sizeValueLabel": "41",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "41",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 noir",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "85ed5e2d-397e-5bad-a0f3-43e3f32dca71",
+          "skuCode": "2354032",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539712"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539712"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "42",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "42",
+          "sizeValueLabel": "42",
+          "sizeValueSortOrder": 2,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17002,
+                  "label": "42",
+                  "order": 2002
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 noir",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "9622c2d8-53d4-5100-ada5-1904286d6acb",
+          "skuCode": "2354033",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539713"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539713"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "43",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "43",
+          "sizeValueLabel": "43",
+          "sizeValueSortOrder": 3,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17003,
+                  "label": "43",
+                  "order": 2003
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 noir",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "45fd198a-9350-50f5-88bb-93dd50d4241e",
+          "skuCode": "2354034",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539714"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539714"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "44",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "44",
+          "sizeValueLabel": "44",
+          "sizeValueSortOrder": 4,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17004,
+                  "label": "44",
+                  "order": 2004
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 noir",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "c7b65a47-a3f7-5e61-bc71-80cd1fc4f5c2",
+          "skuCode": "2354035",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539715"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539715"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "45",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "45",
+          "sizeValueLabel": "45",
+          "sizeValueSortOrder": 5,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17005,
+                  "label": "45",
+                  "order": 2005
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 noir",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        },
+        {
+          "skuId": "a14c4b01-0253-5937-9556-28854d8f5d0f",
+          "skuCode": "2354036",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "c7664fe3-fd3d-566a-a6e6-3e304afb0e17",
+            "5902880b-f0e0-554a-8dad-23db028b84aa",
+            "1a7e6112-125c-5984-97c4-d447551decc8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Basketball"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures"
+            ],
+            [
+              "Tous les sports",
+              "Basketball",
+              "Chaussures",
+              "Chaussures de basket"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Basketball",
+            "Chaussures",
+            "Chaussures de basket",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000063539716"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 59.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "primaryGtins": [
+            "3000063539716"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "46",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "46",
+          "sizeValueLabel": "46",
+          "sizeValueSortOrder": 6,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17006,
+                  "label": "46",
+                  "order": 2006
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Chaussures de basketball Fast 500 noir",
+          "weight": "0,36 kg",
+          "outOfStock": false,
+          "previousPrice": 69.99,
+          "previousPriceWithoutTaxes": 58.32,
+          "discountRate": 14
+        }
+      ],
+      "varianceCode": "c1m6353971"
+    }
+  ],
+  "natureLabel": "chaussures de basketball",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "accroche",
+      "productBenefitValue": "Semelle gomme",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "amorti",
+      "productBenefitValue": "Mousse sous le talon",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "maintien",
+      "productBenefitValue": "Montant mi-haut",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "poids",
+      "productBenefitValue": "360 g",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "CHAUSSURES",
+  "productNatureId": "21221",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Chaussures"
+  },
+  "productNatureGroupLevel2": {
+    "id": "133",
+    "label": "chaussures de basket"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "85fcd998-fca5-5cd9-8b24-f51d7af671c0",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "54b4d41f-149d-5c12-9fcb-725e98df36a9",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "bf5e4466-1dd5-5bb7-8d2e-e0282abb1c09",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.5,
+    "count": 1840
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "basketball"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "basketball"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "8fa0cd40-caaa-53bc-85a4-77348fe3096e",
+      "name": "Basketball"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "4b479986-6c1c-5c2a-bc77-a1ef8c9b8c51",
+      "name": "Basketball"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "intermédiaire"
+    }
+  ],
+  "supermodelPath": "chaussures-de-basketball-fast-500/_/R-p-635397",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/chaussures-de-basketball-fast-500/635397/c1m6353971",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Chaussures de basketball Fast 500"
+}

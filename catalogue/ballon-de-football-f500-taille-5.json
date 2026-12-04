@@ -1,0 +1,681 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "931599",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "70",
+          "label": "blanc",
+          "hexa": "#ffffff"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2620",
+  "brandLabel": "KIPSTA",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/kipsta",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Un ballon fiable pour les matchs du week-end.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "32eb275f-68f5-58b3-903c-9521576f334f",
+    "86b983ef-31ce-572c-acd8-e9e4867e8e9a",
+    "c122c0e3-bef8-5b4f-a392-e3b0034487c8",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Football"
+    ],
+    [
+      "Tous les sports",
+      "Football",
+      "Ballons"
+    ],
+    [
+      "Tous les sports",
+      "Football",
+      "Ballons",
+      "Ballons de match"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Football",
+    "Ballons",
+    "Ballons de match",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "42",
+    "label": "ballons de football"
+  },
+  "communicationWeight": "0,43 kg",
+  "description": "<p>Les joueurs réguliers qui veulent un ballon durable.</p>",
+  "designedFor": "Les joueurs réguliers qui veulent un ballon durable.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Surface douce",
+      "functionalityValue": "Bon contrôle et toucher agréable."
+    },
+    {
+      "functionalityTitle": "Vessie butyle",
+      "functionalityValue": "Il garde la pression plus longtemps."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "5",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "42d964b1-a0c8-571b-a34e-7a85209b3aa2",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests de rebond, de rondeur et de résistance à l'eau.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "9315990",
+      "colors": [
+        {
+          "colorId": "70",
+          "colorLabel": "blanc",
+          "colorHexa": "#ffffff"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "70",
+          "colorLabel": "blanc",
+          "colorHexa": "#ffffff"
+        }
+      ],
+      "composition": "Surface : polyuréthane",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/ballon-de-football-f500-taille-5.png",
+              "media": {
+                "extension": "png",
+                "name": "ballon-de-football-f500-taille-5",
+                "resource": "assets/img/ballon-de-football-f500-taille-5"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Ballon de football F500 taille 5 blanc",
+      "url": "p/ballon-de-football-f500-taille-5-blanc/931599/c1m9315990",
+      "sparePartsUrl": "p-a/ballon-de-football-f500-taille-5/_/N-0?mc=9315990",
+      "skus": [
+        {
+          "skuId": "7d166730-d2ae-529c-8b53-1b9cdb83e9dd",
+          "skuCode": "2316080",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "32eb275f-68f5-58b3-903c-9521576f334f",
+            "86b983ef-31ce-572c-acd8-e9e4867e8e9a",
+            "c122c0e3-bef8-5b4f-a392-e3b0034487c8",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Football"
+            ],
+            [
+              "Tous les sports",
+              "Football",
+              "Ballons"
+            ],
+            [
+              "Tous les sports",
+              "Football",
+              "Ballons",
+              "Ballons de match"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Football",
+            "Ballons",
+            "Ballons de match",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000093159900"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 14.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 14.99,
+          "priceWithoutTaxes": 12.49,
+          "primaryGtins": [
+            "3000093159900"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "4",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "4",
+          "sizeValueLabel": "4",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "4",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Ballon de football F500 taille 5 blanc",
+          "weight": "0,43 kg",
+          "outOfStock": false
+        },
+        {
+          "skuId": "eb63657c-99b1-5448-9ea5-0e0ed27d63f3",
+          "skuCode": "2316081",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "32eb275f-68f5-58b3-903c-9521576f334f",
+            "86b983ef-31ce-572c-acd8-e9e4867e8e9a",
+            "c122c0e3-bef8-5b4f-a392-e3b0034487c8",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Football"
+            ],
+            [
+              "Tous les sports",
+              "Football",
+              "Ballons"
+            ],
+            [
+              "Tous les sports",
+              "Football",
+              "Ballons",
+              "Ballons de match"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Football",
+            "Ballons",
+            "Ballons de match",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000093159901"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 14.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 14.99,
+          "priceWithoutTaxes": 12.49,
+          "primaryGtins": [
+            "3000093159901"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "5",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "5",
+          "sizeValueLabel": "5",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "5",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Ballon de football F500 taille 5 blanc",
+          "weight": "0,43 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m9315990"
+    }
+  ],
+  "natureLabel": "ballons de football",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "durabilité",
+      "productBenefitValue": "Coutures renforcées",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "pression",
+      "productBenefitValue": "Vessie butyle",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "toucher",
+      "productBenefitValue": "Surface douce",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "taille",
+      "productBenefitValue": "Taille 5 officielle",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "FOOTBALL",
+  "productNatureId": "21184",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "132",
+    "label": "ballons"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "89c37951-c5fc-5d0e-9c14-4f46559349d5",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "5a07bc66-7480-5436-9d79-a65e6d5e9404",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "e7ab23f6-2214-5c9a-82b1-6f7cb46ec899",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.7,
+    "count": 6420
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "football"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "football"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "1c8c706c-e2a2-5abc-8d14-daf0835b45fe",
+      "name": "Football"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "4a9e3d1f-200a-5bab-8c53-88dad0c74b52",
+      "name": "Football"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "intermédiaire"
+    }
+  ],
+  "supermodelPath": "ballon-de-football-f500-taille-5/_/R-p-931599",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/ballon-de-football-f500-taille-5/931599/c1m9315991",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Ballon de football F500 taille 5",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": null
+}

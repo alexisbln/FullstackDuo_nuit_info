@@ -1,0 +1,2414 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "821905",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "60",
+          "label": "bleu",
+          "hexa": "#1565c0"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "61",
+          "label": "noir",
+          "hexa": "#1a1a1a"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2721",
+  "brandLabel": "FORCLAZ",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/forclaz",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Elle encaisse la pluie en montagne et se range dans le sac.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+    "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+    "4a75e207-7340-5141-85c3-73db336ec33b",
+    "a929da4a-126d-5c09-8473-75f549bf3188",
+    "8e8bcb75-71de-5058-8d38-92f79eb70344",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Randonnée"
+    ],
+    [
+      "Tous les sports",
+      "Randonnée",
+      "Vêtements"
+    ],
+    [
+      "Tous les sports",
+      "Randonnée",
+      "Vêtements",
+      "Vestes imperméables"
+    ],
+    [
+      "Bons plans & prix justes"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Randonnée",
+    "Vêtements",
+    "Vestes imperméables",
+    "Bons plans & prix justes",
+    "Bons plans",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.0142",
+    "production": "0",
+    "total": "10.5",
+    "transport": "0.0379",
+    "use": "3.15"
+  },
+  "commercialProductNature": {
+    "id": "52",
+    "label": "vestes"
+  },
+  "communicationWeight": "0,48 kg",
+  "description": "<p>Les randonneurs qui partent par tous les temps.</p>",
+  "designedFor": "Les randonneurs qui partent par tous les temps.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Coutures thermosoudées",
+      "functionalityValue": "Aucune goutte ne passe par les coutures."
+    },
+    {
+      "functionalityTitle": "Capuche ajustable",
+      "functionalityValue": "Elle se règle même avec un casque."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "add2b969-b535-5a9d-8924-116e587cfaf1",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests sous pluie battante et de respirabilité.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "8219050",
+      "colors": [
+        {
+          "colorId": "60",
+          "colorLabel": "bleu",
+          "colorHexa": "#1565c0"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "60",
+          "colorLabel": "bleu",
+          "colorHexa": "#1565c0"
+        }
+      ],
+      "composition": "Veste : 100 % polyamide",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/veste-impermeable-de-randonnee-mt500-homme.png",
+              "media": {
+                "extension": "png",
+                "name": "veste-impermeable-de-randonnee-mt500-homme",
+                "resource": "assets/img/veste-impermeable-de-randonnee-mt500-homme"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Veste imperméable de randonnée MT500 homme bleu",
+      "url": "p/veste-impermeable-de-randonnee-mt500-homme-bleu/821905/c1m8219050",
+      "sparePartsUrl": "p-a/veste-impermeable-de-randonnee-mt500-homme/_/N-0?mc=8219050",
+      "skus": [
+        {
+          "skuId": "80d5d771-9e1f-51da-96af-21b3b0d11ccd",
+          "skuCode": "2219130",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190500"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190500"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "S",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "S",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme bleu",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "58fa00a4-13d1-58ba-ba31-388a71a06626",
+          "skuCode": "2219131",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190501"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190501"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "M",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "M",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme bleu",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "92165aca-1481-5f10-9bb3-09c5a802745f",
+          "skuCode": "2219132",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190502"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190502"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": 2,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17002,
+                  "label": "L",
+                  "order": 2002
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme bleu",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "f4ef3738-47f4-5fb9-8a08-14efe850c8b0",
+          "skuCode": "2219133",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190503"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190503"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "XL",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "XL",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": 3,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17003,
+                  "label": "XL",
+                  "order": 2003
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme bleu",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "b48a5f78-ba72-5806-b9f6-bf0506c08d88",
+          "skuCode": "2219134",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190504"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190504"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "XXL",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "XXL",
+          "sizeValueLabel": "XXL",
+          "sizeValueSortOrder": 4,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17004,
+                  "label": "XXL",
+                  "order": 2004
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme bleu",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        }
+      ],
+      "varianceCode": "c1m8219050"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "8219051",
+      "colors": [
+        {
+          "colorId": "61",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "61",
+          "colorLabel": "noir",
+          "colorHexa": "#1a1a1a"
+        }
+      ],
+      "composition": "Veste : 100 % polyamide",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/veste-impermeable-de-randonnee-mt500-homme.png",
+              "media": {
+                "extension": "png",
+                "name": "veste-impermeable-de-randonnee-mt500-homme",
+                "resource": "assets/img/veste-impermeable-de-randonnee-mt500-homme"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Veste imperméable de randonnée MT500 homme noir",
+      "url": "p/veste-impermeable-de-randonnee-mt500-homme-noir/821905/c1m8219051",
+      "sparePartsUrl": "p-a/veste-impermeable-de-randonnee-mt500-homme/_/N-0?mc=8219051",
+      "skus": [
+        {
+          "skuId": "fc4fcc33-c113-5238-949b-5f52e9b98a89",
+          "skuCode": "2219130",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190510"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190510"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "S",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "S",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme noir",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "3c2eb538-60ba-531e-9a25-de8ccd9c8070",
+          "skuCode": "2219131",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190511"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190511"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "M",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "M",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme noir",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "265b5bfe-6ebf-5a62-8b9d-54c0758dee91",
+          "skuCode": "2219132",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190512"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190512"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": 2,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17002,
+                  "label": "L",
+                  "order": 2002
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme noir",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "b8b5a09d-8c51-5bb4-939e-1219fc043052",
+          "skuCode": "2219133",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190513"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190513"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "XL",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "XL",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": 3,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17003,
+                  "label": "XL",
+                  "order": 2003
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme noir",
+          "weight": "0,48 kg",
+          "outOfStock": false,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        },
+        {
+          "skuId": "7f316265-b10e-5396-b409-8a3ec1e45e92",
+          "skuCode": "2219134",
+          "availability": false,
+          "availableInStores": [],
+          "availableOnline": false,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "b9d2cac3-d550-5b0b-bdda-13bf791b1574",
+            "4a75e207-7340-5141-85c3-73db336ec33b",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Vêtements",
+              "Vestes imperméables"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Vêtements",
+            "Vestes imperméables",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000082190514"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 89.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 89.99,
+          "priceWithoutTaxes": 74.99,
+          "primaryGtins": [
+            "3000082190514"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "XXL",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "XXL",
+          "sizeValueLabel": "XXL",
+          "sizeValueSortOrder": 4,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17004,
+                  "label": "XXL",
+                  "order": 2004
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Veste imperméable de randonnée MT500 homme noir",
+          "weight": "0,48 kg",
+          "outOfStock": true,
+          "previousPrice": 109.99,
+          "previousPriceWithoutTaxes": 91.66,
+          "discountRate": 18
+        }
+      ],
+      "varianceCode": "c1m8219051"
+    }
+  ],
+  "natureLabel": "vestes",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "imperméabilité",
+      "productBenefitValue": "Colonne d'eau 20 000 mm",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "ventilation",
+      "productBenefitValue": "Aérations sous les bras",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "poids",
+      "productBenefitValue": "480 g",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "poches",
+      "productBenefitValue": "2 poches zippées",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "HABILLEMENT",
+  "productNatureId": "21554",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Textile"
+  },
+  "productNatureGroupLevel2": {
+    "id": "142",
+    "label": "vestes imperméables"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "5a3addd8-e704-5ee9-abcd-96304b79faf4",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "f50cdd13-febd-55b4-8be0-c8e4ce3ad55d",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "80da833b-1d59-5d6a-852b-ba29c24a339c",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.5,
+    "count": 2240
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "randonnée"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "randonnée"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "832d57d7-f440-5be3-8f94-dabaf9f6cbe7",
+      "name": "Randonnée"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "af849dbc-eaf8-59fa-927d-35d13ebf5375",
+      "name": "Randonnée"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "confirmé"
+    },
+    {
+      "structurationValueStructurationTypeId": "7",
+      "structurationTypeLabel": "imperméabilité",
+      "structurationValueId": "2",
+      "structurationValueLabel": "imperméable"
+    }
+  ],
+  "supermodelPath": "veste-impermeable-de-randonnee-mt500-homme/_/R-p-821905",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/veste-impermeable-de-randonnee-mt500-homme/821905/c1m8219051",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Veste imperméable de randonnée MT500 homme"
+}

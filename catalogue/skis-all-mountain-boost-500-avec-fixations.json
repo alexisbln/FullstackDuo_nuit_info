@@ -1,0 +1,929 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "336828",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "150",
+          "label": "bleu et rouge",
+          "hexa": "#1c4fa0"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2511",
+  "brandLabel": "WEDZE",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/wedze",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Faciles à tourner, rassurants sur toutes les pistes.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "98190037-4885-5c31-89b5-51f79104bf05",
+    "bcc4791c-c7ba-504d-8693-93c905caa46e",
+    "9f54f9e3-3eed-5ef2-8fb0-4ac36d8ddddd",
+    "a929da4a-126d-5c09-8473-75f549bf3188",
+    "8e8bcb75-71de-5058-8d38-92f79eb70344",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Ski"
+    ],
+    [
+      "Tous les sports",
+      "Ski",
+      "Skis"
+    ],
+    [
+      "Tous les sports",
+      "Ski",
+      "Skis",
+      "Skis all-mountain"
+    ],
+    [
+      "Bons plans & prix justes"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Ski",
+    "Skis",
+    "Skis all-mountain",
+    "Bons plans & prix justes",
+    "Bons plans",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "52",
+    "label": "skis"
+  },
+  "communicationWeight": "6,2 kg",
+  "description": "<p>Les skieurs de niveau intermédiaire.</p>",
+  "designedFor": "Les skieurs de niveau intermédiaire.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Rocker de spatule",
+      "functionalityValue": "Entrée de virage facile."
+    },
+    {
+      "functionalityTitle": "Âme bois",
+      "functionalityValue": "Accroche et stabilité."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "5",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "a451afb8-8af0-5e1c-9826-3bcce537efe7",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests de flexion et de torsion à froid.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "3368280",
+      "colors": [
+        {
+          "colorId": "150",
+          "colorLabel": "bleu et rouge",
+          "colorHexa": "#1c4fa0"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "150",
+          "colorLabel": "bleu et rouge",
+          "colorHexa": "#1c4fa0"
+        }
+      ],
+      "composition": "Âme : bois, semelle : polyéthylène",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/skis-all-mountain-boost-500-avec-fixations.png",
+              "media": {
+                "extension": "png",
+                "name": "skis-all-mountain-boost-500-avec-fixations",
+                "resource": "assets/img/skis-all-mountain-boost-500-avec-fixations"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Skis all-mountain Boost 500 avec fixations bleu et rouge",
+      "url": "p/skis-all-mountain-boost-500-avec-fixations-bleu-et-rouge/336828/c1m3368280",
+      "sparePartsUrl": "p-a/skis-all-mountain-boost-500-avec-fixations/_/N-0?mc=3368280",
+      "skus": [
+        {
+          "skuId": "260ef32f-1b8a-5d92-b472-462cd7158a95",
+          "skuCode": "2368310",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "bcc4791c-c7ba-504d-8693-93c905caa46e",
+            "9f54f9e3-3eed-5ef2-8fb0-4ac36d8ddddd",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Skis"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Skis",
+              "Skis all-mountain"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Skis",
+            "Skis all-mountain",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000033682800"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 299.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 299.99,
+          "priceWithoutTaxes": 249.99,
+          "primaryGtins": [
+            "3000033682800"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "150",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "150",
+          "sizeValueLabel": "150",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "150",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Skis all-mountain Boost 500 avec fixations bleu et rouge",
+          "weight": "6,2 kg",
+          "outOfStock": false,
+          "previousPrice": 349.99,
+          "previousPriceWithoutTaxes": 291.66,
+          "discountRate": 14
+        },
+        {
+          "skuId": "70dc3eee-d5f3-59bb-a128-e6576a891a7a",
+          "skuCode": "2368311",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "bcc4791c-c7ba-504d-8693-93c905caa46e",
+            "9f54f9e3-3eed-5ef2-8fb0-4ac36d8ddddd",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Skis"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Skis",
+              "Skis all-mountain"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Skis",
+            "Skis all-mountain",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000033682801"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 299.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 299.99,
+          "priceWithoutTaxes": 249.99,
+          "primaryGtins": [
+            "3000033682801"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "160",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "160",
+          "sizeValueLabel": "160",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "160",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Skis all-mountain Boost 500 avec fixations bleu et rouge",
+          "weight": "6,2 kg",
+          "outOfStock": false,
+          "previousPrice": 349.99,
+          "previousPriceWithoutTaxes": 291.66,
+          "discountRate": 14
+        },
+        {
+          "skuId": "02764c70-89d8-5345-a6e2-e7734103114c",
+          "skuCode": "2368312",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "98190037-4885-5c31-89b5-51f79104bf05",
+            "bcc4791c-c7ba-504d-8693-93c905caa46e",
+            "9f54f9e3-3eed-5ef2-8fb0-4ac36d8ddddd",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Ski"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Skis"
+            ],
+            [
+              "Tous les sports",
+              "Ski",
+              "Skis",
+              "Skis all-mountain"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Ski",
+            "Skis",
+            "Skis all-mountain",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000033682802"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 299.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 299.99,
+          "priceWithoutTaxes": 249.99,
+          "primaryGtins": [
+            "3000033682802"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "170",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "170",
+          "sizeValueLabel": "170",
+          "sizeValueSortOrder": 2,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17002,
+                  "label": "170",
+                  "order": 2002
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Skis all-mountain Boost 500 avec fixations bleu et rouge",
+          "weight": "6,2 kg",
+          "outOfStock": false,
+          "previousPrice": 349.99,
+          "previousPriceWithoutTaxes": 291.66,
+          "discountRate": 14
+        }
+      ],
+      "varianceCode": "c1m3368280"
+    }
+  ],
+  "natureLabel": "skis",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Pistes et neige fraîche",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "largeur",
+      "productBenefitValue": "82 mm au patin",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "fixations",
+      "productBenefitValue": "Fixations réglables incluses",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "niveau",
+      "productBenefitValue": "Intermédiaire",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "SKI",
+  "productNatureId": "21554",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "142",
+    "label": "skis alpins"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "a982962b-45c9-567e-a7b1-0719570dd7fe",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "6888c29d-afc1-54fa-91dd-0f39746eb94a",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "6ce73944-db49-5dce-bbd9-25f687452e05",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.5,
+    "count": 412
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "ski"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "ski"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "93003237-2f4c-5f75-8bd7-8c7d3e2befc3",
+      "name": "Ski"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "a2cdaea6-2b37-5e94-93a5-71e41e98264c",
+      "name": "Ski"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "intermédiaire"
+    },
+    {
+      "structurationValueStructurationTypeId": "7",
+      "structurationTypeLabel": "largeur",
+      "structurationValueId": "2",
+      "structurationValueLabel": "82 mm"
+    }
+  ],
+  "supermodelPath": "skis-all-mountain-boost-500-avec-fixations/_/R-p-336828",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/skis-all-mountain-boost-500-avec-fixations/336828/c1m3368281",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Skis all-mountain Boost 500 avec fixations",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": "Réglage des fixations en atelier."
+}

@@ -1,0 +1,1128 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "617988",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "40",
+          "label": "bleu",
+          "hexa": "#1c3a5e"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "41",
+          "label": "vert kaki",
+          "hexa": "#5d6b45"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2721",
+  "brandLabel": "FORCLAZ",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/forclaz",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "Un sac de trek qui épouse ton dos, même après 6 heures de marche.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+    "fba42f9c-e445-5053-925e-c072e8ba46cf",
+    "348ab16e-54c3-5263-9395-e2f648c75be5",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Randonnée"
+    ],
+    [
+      "Tous les sports",
+      "Randonnée",
+      "Sacs à dos"
+    ],
+    [
+      "Tous les sports",
+      "Randonnée",
+      "Sacs à dos",
+      "Sacs à dos trek"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Randonnée",
+    "Sacs à dos",
+    "Sacs à dos trek",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "43",
+    "label": "sacs à dos"
+  },
+  "communicationWeight": "1,8 kg",
+  "description": "<p>Les randonneurs qui partent plusieurs jours en autonomie.</p>",
+  "designedFor": "Les randonneurs qui partent plusieurs jours en autonomie.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "Dos ventilé",
+      "functionalityValue": "Un volume d'air entre le sac et le dos limite la transpiration."
+    },
+    {
+      "functionalityTitle": "Ceinture matelassée",
+      "functionalityValue": "Le poids se répartit sur les hanches."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "2e6c3e26-50bf-52ef-a878-bad0c985ac0b",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "10 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests de charge à 20 kg et de résistance des coutures.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "6179880",
+      "colors": [
+        {
+          "colorId": "40",
+          "colorLabel": "bleu",
+          "colorHexa": "#1c3a5e"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "40",
+          "colorLabel": "bleu",
+          "colorHexa": "#1c3a5e"
+        }
+      ],
+      "composition": "Tissu : 100 % polyamide",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/sac-a-dos-de-randonnee-50-l-mt500.png",
+              "media": {
+                "extension": "png",
+                "name": "sac-a-dos-de-randonnee-50-l-mt500",
+                "resource": "assets/img/sac-a-dos-de-randonnee-50-l-mt500"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Sac à dos de randonnée 50 L MT500 bleu",
+      "url": "p/sac-a-dos-de-randonnee-50-l-mt500-bleu/617988/c1m6179880",
+      "sparePartsUrl": "p-a/sac-a-dos-de-randonnee-50-l-mt500/_/N-0?mc=6179880",
+      "skus": [
+        {
+          "skuId": "4a5adbc8-8fd6-5a42-a8d5-1045644fa348",
+          "skuCode": "2179940",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "fba42f9c-e445-5053-925e-c072e8ba46cf",
+            "348ab16e-54c3-5263-9395-e2f648c75be5",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos",
+              "Sacs à dos trek"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Sacs à dos",
+            "Sacs à dos trek",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000061798800"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 109.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 109.99,
+          "priceWithoutTaxes": 91.66,
+          "primaryGtins": [
+            "3000061798800"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "S/M",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "S/M",
+          "sizeValueLabel": "S/M",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "S/M",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac à dos de randonnée 50 L MT500 bleu",
+          "weight": "1,8 kg",
+          "outOfStock": false
+        },
+        {
+          "skuId": "32e7d8bf-ad36-533d-b55c-0c7bc217203b",
+          "skuCode": "2179941",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "fba42f9c-e445-5053-925e-c072e8ba46cf",
+            "348ab16e-54c3-5263-9395-e2f648c75be5",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos",
+              "Sacs à dos trek"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Sacs à dos",
+            "Sacs à dos trek",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000061798801"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 109.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 109.99,
+          "priceWithoutTaxes": 91.66,
+          "primaryGtins": [
+            "3000061798801"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "M/L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "M/L",
+          "sizeValueLabel": "M/L",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "M/L",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac à dos de randonnée 50 L MT500 bleu",
+          "weight": "1,8 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m6179880"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "6179881",
+      "colors": [
+        {
+          "colorId": "41",
+          "colorLabel": "vert kaki",
+          "colorHexa": "#5d6b45"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "41",
+          "colorLabel": "vert kaki",
+          "colorHexa": "#5d6b45"
+        }
+      ],
+      "composition": "Tissu : 100 % polyamide",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/sac-a-dos-de-randonnee-50-l-mt500.png",
+              "media": {
+                "extension": "png",
+                "name": "sac-a-dos-de-randonnee-50-l-mt500",
+                "resource": "assets/img/sac-a-dos-de-randonnee-50-l-mt500"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Sac à dos de randonnée 50 L MT500 vert kaki",
+      "url": "p/sac-a-dos-de-randonnee-50-l-mt500-vert-kaki/617988/c1m6179881",
+      "sparePartsUrl": "p-a/sac-a-dos-de-randonnee-50-l-mt500/_/N-0?mc=6179881",
+      "skus": [
+        {
+          "skuId": "9ee9d09b-693c-5590-87fe-8ce113aac618",
+          "skuCode": "2179940",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "fba42f9c-e445-5053-925e-c072e8ba46cf",
+            "348ab16e-54c3-5263-9395-e2f648c75be5",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos",
+              "Sacs à dos trek"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Sacs à dos",
+            "Sacs à dos trek",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000061798810"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 109.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 109.99,
+          "priceWithoutTaxes": 91.66,
+          "primaryGtins": [
+            "3000061798810"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "S/M",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "S/M",
+          "sizeValueLabel": "S/M",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "S/M",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac à dos de randonnée 50 L MT500 vert kaki",
+          "weight": "1,8 kg",
+          "outOfStock": false
+        },
+        {
+          "skuId": "69782572-5769-5e73-8f04-8bfd66eb0c3e",
+          "skuCode": "2179941",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "a327ed2e-b5fc-5d02-9274-ecc20ea02c5e",
+            "fba42f9c-e445-5053-925e-c072e8ba46cf",
+            "348ab16e-54c3-5263-9395-e2f648c75be5",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos"
+            ],
+            [
+              "Tous les sports",
+              "Randonnée",
+              "Sacs à dos",
+              "Sacs à dos trek"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Randonnée",
+            "Sacs à dos",
+            "Sacs à dos trek",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "STANDARD",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000061798811"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 109.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 109.99,
+          "priceWithoutTaxes": 91.66,
+          "primaryGtins": [
+            "3000061798811"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "M/L",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "M/L",
+          "sizeValueLabel": "M/L",
+          "sizeValueSortOrder": 1,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17001,
+                  "label": "M/L",
+                  "order": 2001
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Sac à dos de randonnée 50 L MT500 vert kaki",
+          "weight": "1,8 kg",
+          "outOfStock": false
+        }
+      ],
+      "varianceCode": "c1m6179881"
+    }
+  ],
+  "natureLabel": "sacs à dos",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "volume",
+      "productBenefitValue": "50 litres",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "portage",
+      "productBenefitValue": "Ceinture et bretelles ajustables",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "accès",
+      "productBenefitValue": "Ouverture latérale et haute",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "rangement",
+      "productBenefitValue": "Poche pour poche à eau",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "RANDONNÉE",
+  "productNatureId": "21221",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "133",
+    "label": "sacs à dos de randonnée"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "89cf7f30-42fc-568e-9da5-31b6b5661797",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "177cc54f-06c9-556c-a58e-897d2d518dda",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "fb5e3c6d-810b-504c-848a-60ac7e0a4a1a",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.6,
+    "count": 1520
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "randonnée"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "randonnée"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "832d57d7-f440-5be3-8f94-dabaf9f6cbe7",
+      "name": "Randonnée"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "af849dbc-eaf8-59fa-927d-35d13ebf5375",
+      "name": "Randonnée"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "confirmé"
+    },
+    {
+      "structurationValueStructurationTypeId": "7",
+      "structurationTypeLabel": "volume",
+      "structurationValueId": "2",
+      "structurationValueLabel": "50 L"
+    }
+  ],
+  "supermodelPath": "sac-a-dos-de-randonnee-50-l-mt500/_/R-p-617988",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/sac-a-dos-de-randonnee-50-l-mt500/617988/c1m6179881",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Sac à dos de randonnée 50 L MT500",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": null
+}

@@ -1,0 +1,1041 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T05:48:03.979Z",
+    "expiryDate": null
+  },
+  "supermodelId": "815240",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "130",
+          "label": "violet",
+          "hexa": "#6d4c9f"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "131",
+          "label": "bleu",
+          "hexa": "#1e88e5"
+        }
+      ]
+    },
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB"
+      ],
+      "values": [
+        {
+          "id": "132",
+          "label": "gris",
+          "hexa": "#7b838b"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2721",
+  "brandLabel": "KIMJALY",
+  "brandLogoId": "",
+  "brandLogoUrl": "",
+  "brandType": "passion",
+  "brandUrl": "brands/kimjaly",
+  "careSymbols": [
+    {
+      "careSymbolId": "10",
+      "careSymbolLabel": "Laver avec un programme délicat.",
+      "careSymbolPicto": "82500"
+    },
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas utiliser de sèche-linge.",
+      "careSymbolPicto": "82501"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "27",
+      "name": "Laver avec un programme délicat."
+    },
+    {
+      "id": "28",
+      "name": "Ne pas utiliser de sèche-linge."
+    }
+  ],
+  "catchline": "8 mm d'épaisseur pour protéger les genoux et ne pas glisser.",
+  "categories": [
+    "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+    "6bbaff27-29fe-5e01-9715-b5efeddb290e",
+    "976fa57b-efdc-5255-a617-6cd4499e406b",
+    "4e0e83e8-985b-58b2-992e-3d513a4b0ec8",
+    "a929da4a-126d-5c09-8473-75f549bf3188",
+    "8e8bcb75-71de-5058-8d38-92f79eb70344",
+    "94d16d0b-71a6-50a9-b793-b6b914c02254",
+    "6de33093-0d99-5915-98de-34bc0b025032"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Yoga"
+    ],
+    [
+      "Tous les sports",
+      "Yoga",
+      "Tapis"
+    ],
+    [
+      "Tous les sports",
+      "Yoga",
+      "Tapis",
+      "Tapis de yoga"
+    ],
+    [
+      "Bons plans & prix justes"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Yoga",
+    "Tapis",
+    "Tapis de yoga",
+    "Bons plans & prix justes",
+    "Bons plans",
+    "Boutiques",
+    "Boutiques sport"
+  ],
+  "commercialProductNature": {
+    "id": "36",
+    "label": "tapis de yoga"
+  },
+  "communicationWeight": "1,1 kg",
+  "description": "<p>Les pratiquants de yoga, pilates et étirements.</p>",
+  "designedFor": "Les pratiquants de yoga, pilates et étirements.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "8 mm de confort",
+      "functionalityValue": "Protège poignets et genoux."
+    },
+    {
+      "functionalityTitle": "Surface antidérapante",
+      "functionalityValue": "Prise ferme sur le sol."
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "5",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "5e17f53f-4070-5053-b888-83f3ddaddf31",
+      "name": "Mixte"
+    }
+  ],
+  "guarantee": "2 ans",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Tests d'adhérence et de déformation.",
+  "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+  "maintenanceAdv": "Laver avec un programme délicat.\nNe pas utiliser de sèche-linge.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "8152400",
+      "colors": [
+        {
+          "colorId": "130",
+          "colorLabel": "violet",
+          "colorHexa": "#6d4c9f"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "130",
+          "colorLabel": "violet",
+          "colorHexa": "#6d4c9f"
+        }
+      ],
+      "composition": "Mousse : 100 % PVC",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/tapis-de-yoga-confort-8-mm.png",
+              "media": {
+                "extension": "png",
+                "name": "tapis-de-yoga-confort-8-mm",
+                "resource": "assets/img/tapis-de-yoga-confort-8-mm"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Tapis de yoga confort 8 mm violet",
+      "url": "p/tapis-de-yoga-confort-8-mm-violet/815240/c1m8152400",
+      "sparePartsUrl": "p-a/tapis-de-yoga-confort-8-mm/_/N-0?mc=8152400",
+      "skus": [
+        {
+          "skuId": "b29be72c-f85c-57d3-8698-6404dd546c2c",
+          "skuCode": "2152480",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "6bbaff27-29fe-5e01-9715-b5efeddb290e",
+            "976fa57b-efdc-5255-a617-6cd4499e406b",
+            "4e0e83e8-985b-58b2-992e-3d513a4b0ec8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Yoga"
+            ],
+            [
+              "Tous les sports",
+              "Yoga",
+              "Tapis"
+            ],
+            [
+              "Tous les sports",
+              "Yoga",
+              "Tapis",
+              "Tapis de yoga"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Yoga",
+            "Tapis",
+            "Tapis de yoga",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000081524000"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 19.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 19.99,
+          "priceWithoutTaxes": 16.66,
+          "primaryGtins": [
+            "3000081524000"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "Unique",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "Unique",
+          "sizeValueLabel": "Unique",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "Unique",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Tapis de yoga confort 8 mm violet",
+          "weight": "1,1 kg",
+          "outOfStock": false,
+          "previousPrice": 24.99,
+          "previousPriceWithoutTaxes": 20.82,
+          "discountRate": 20
+        }
+      ],
+      "varianceCode": "c1m8152400"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "8152401",
+      "colors": [
+        {
+          "colorId": "131",
+          "colorLabel": "bleu",
+          "colorHexa": "#1e88e5"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "131",
+          "colorLabel": "bleu",
+          "colorHexa": "#1e88e5"
+        }
+      ],
+      "composition": "Mousse : 100 % PVC",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/tapis-de-yoga-confort-8-mm.png",
+              "media": {
+                "extension": "png",
+                "name": "tapis-de-yoga-confort-8-mm",
+                "resource": "assets/img/tapis-de-yoga-confort-8-mm"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Tapis de yoga confort 8 mm bleu",
+      "url": "p/tapis-de-yoga-confort-8-mm-bleu/815240/c1m8152401",
+      "sparePartsUrl": "p-a/tapis-de-yoga-confort-8-mm/_/N-0?mc=8152401",
+      "skus": [
+        {
+          "skuId": "44633518-5ac4-5e06-9f58-973d6947609d",
+          "skuCode": "2152480",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "6bbaff27-29fe-5e01-9715-b5efeddb290e",
+            "976fa57b-efdc-5255-a617-6cd4499e406b",
+            "4e0e83e8-985b-58b2-992e-3d513a4b0ec8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Yoga"
+            ],
+            [
+              "Tous les sports",
+              "Yoga",
+              "Tapis"
+            ],
+            [
+              "Tous les sports",
+              "Yoga",
+              "Tapis",
+              "Tapis de yoga"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Yoga",
+            "Tapis",
+            "Tapis de yoga",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000081524010"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 19.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 19.99,
+          "priceWithoutTaxes": 16.66,
+          "primaryGtins": [
+            "3000081524010"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "Unique",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "Unique",
+          "sizeValueLabel": "Unique",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "Unique",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Tapis de yoga confort 8 mm bleu",
+          "weight": "1,1 kg",
+          "outOfStock": false,
+          "previousPrice": 24.99,
+          "previousPriceWithoutTaxes": 20.82,
+          "discountRate": 20
+        }
+      ],
+      "varianceCode": "c1m8152401"
+    },
+    {
+      "availableOnline": true,
+      "modelId": "8152402",
+      "colors": [
+        {
+          "colorId": "132",
+          "colorLabel": "gris",
+          "colorHexa": "#7b838b"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "132",
+          "colorLabel": "gris",
+          "colorHexa": "#7b838b"
+        }
+      ],
+      "composition": "Mousse : 100 % PVC",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "assets/img/tapis-de-yoga-confort-8-mm.png",
+              "media": {
+                "extension": "png",
+                "name": "tapis-de-yoga-confort-8-mm",
+                "resource": "assets/img/tapis-de-yoga-confort-8-mm"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Tapis de yoga confort 8 mm gris",
+      "url": "p/tapis-de-yoga-confort-8-mm-gris/815240/c1m8152402",
+      "sparePartsUrl": "p-a/tapis-de-yoga-confort-8-mm/_/N-0?mc=8152402",
+      "skus": [
+        {
+          "skuId": "54df3283-3825-5afe-b5a2-74f0dc125cb5",
+          "skuCode": "2152480",
+          "availability": true,
+          "availableInStores": [
+            "00064",
+            "02708"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+            "6bbaff27-29fe-5e01-9715-b5efeddb290e",
+            "976fa57b-efdc-5255-a617-6cd4499e406b",
+            "4e0e83e8-985b-58b2-992e-3d513a4b0ec8",
+            "a929da4a-126d-5c09-8473-75f549bf3188",
+            "8e8bcb75-71de-5058-8d38-92f79eb70344",
+            "94d16d0b-71a6-50a9-b793-b6b914c02254",
+            "6de33093-0d99-5915-98de-34bc0b025032"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Yoga"
+            ],
+            [
+              "Tous les sports",
+              "Yoga",
+              "Tapis"
+            ],
+            [
+              "Tous les sports",
+              "Yoga",
+              "Tapis",
+              "Tapis de yoga"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Yoga",
+            "Tapis",
+            "Tapis de yoga",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Boutiques",
+            "Boutiques sport"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 3.79,
+              "priceWithoutTaxes": 3.158,
+              "priceStart": "2025-03-09T23:00:00.000Z",
+              "vat": 0.2,
+              "pricePerUnit": 1.27,
+              "discountType": "STANDARD",
+              "currency": "EUR",
+              "informativePrices": [
+                {
+                  "value": 5,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "Dernières quantités",
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountType": "PERCENTAGE",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "3000081524020"
+          ],
+          "informativePrices": [
+            {
+              "value": 5,
+              "type": "INITIAL"
+            }
+          ],
+          "itemQuantity": 3,
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "f13af5a5-42cc-5de9-9977-1e5eead448f8",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "price": 19.99,
+          "pricePerUnit": 1.27,
+          "priceStart": 19.99,
+          "priceWithoutTaxes": 16.66,
+          "primaryGtins": [
+            "3000081524020"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {},
+            "J-15": {},
+            "J-30": {}
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "Unique",
+          "sizeGridId": "Z272",
+          "sizeGridValue": "Unique",
+          "sizeValueLabel": "Unique",
+          "sizeValueSortOrder": 0,
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17000,
+                  "label": "Unique",
+                  "order": 2000
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "LAST_CHANCE",
+              "name": "LAST_CHANCE",
+              "display": [
+                {
+                  "text": "Dernières quantités"
+                }
+              ],
+              "type": "TEMPORARY",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "CORRUPTED",
+          "vat": 0.2,
+          "webLabel": "Tapis de yoga confort 8 mm gris",
+          "weight": "1,1 kg",
+          "outOfStock": false,
+          "previousPrice": 24.99,
+          "previousPriceWithoutTaxes": 20.82,
+          "discountRate": 20
+        }
+      ],
+      "varianceCode": "c1m8152402"
+    }
+  ],
+  "natureLabel": "tapis de yoga",
+  "productBenefits": [
+    {
+      "productBenefitId": "100",
+      "productBenefitLabel": "épaisseur",
+      "productBenefitValue": "8 mm",
+      "productBenefitPicto": "82600"
+    },
+    {
+      "productBenefitId": "101",
+      "productBenefitLabel": "adhérence",
+      "productBenefitValue": "Surface antidérapante",
+      "productBenefitPicto": "82601"
+    },
+    {
+      "productBenefitId": "102",
+      "productBenefitLabel": "dimensions",
+      "productBenefitValue": "180 x 61 cm",
+      "productBenefitPicto": "82602"
+    },
+    {
+      "productBenefitId": "103",
+      "productBenefitLabel": "poids",
+      "productBenefitValue": "1,1 kg",
+      "productBenefitPicto": "82603"
+    }
+  ],
+  "parentProductNatureLabel": "YOGA",
+  "productNatureId": "20962",
+  "productNatureGroupLevel1": {
+    "id": "112",
+    "label": "Matériel"
+  },
+  "productNatureGroupLevel2": {
+    "id": "126",
+    "label": "tapis"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "72767fa0-63ff-5a79-8035-e44284d31483",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999000,
+      "computed": false
+    },
+    {
+      "rankingName": "471783e9-1edf-582d-8e7a-526542c98af0",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999037,
+      "computed": false
+    },
+    {
+      "rankingName": "df224db8-c0c5-5b2f-aa48-2e8572d5aecd",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999074,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.6,
+    "count": 4180
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "30",
+      "sportGroupLabel": "yoga"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 100,
+      "sportLabel": "yoga"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "d7773891-e12a-5bc8-9851-c14f2d9f6b76",
+      "name": "Yoga"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "5a64867f-e2a7-5139-9dca-9e052e4f5f08",
+      "name": "Yoga"
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "tous niveaux"
+    }
+  ],
+  "supermodelPath": "tapis-de-yoga-confort-8-mm/_/R-p-815240",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/tapis-de-yoga-confort-8-mm/815240/c1m8152401",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 3,
+      "channel": "ALL"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Tapis de yoga confort 8 mm",
+  "notice": "Notice d'utilisation fournie avec le produit.",
+  "storageAdv": "Ranger dans un endroit frais et sec.",
+  "usageRestriction": null
+}
